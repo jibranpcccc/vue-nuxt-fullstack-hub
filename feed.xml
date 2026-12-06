@@ -4,10 +4,17 @@
     <title>Vue 3 &amp; Nuxt Fullstack Hub</title>
     <link>https://vue-nuxt-fullstack-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 08:14:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:39:11 GMT</lastBuildDate>
     <atom:link href="https://vue-nuxt-fullstack-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: Anthropic Claude Discord (Discord)</title>
+      <link>https://discord.gg/anthropic</link>
+      <guid isPermaLink="false">https://vue-nuxt-fullstack-hub.netlify.app/#vue-3-nuxt-fullstack-hub-discord-13-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 09:39:11 GMT</pubDate>
+      <description>Newly verified community added to Vue 3 &amp; Nuxt Fullstack Hub: Community server discussing Claude API integrations, prompt techniques, and AI safety evaluations.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/ClaudeAI Anthropic Community (Reddit)</title>
       <link>https://www.reddit.com/r/ClaudeAI/</link>
       <guid isPermaLink="false">https://vue-nuxt-fullstack-hub.netlify.app/#vue-3-nuxt-fullstack-hub-reddit-12-2026-12-02</guid>
@@ -173,13 +180,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://vue-nuxt-fullstack-hub.netlify.app/#vue-nuxt-fullstack-hub-forum-20261015-1-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 06:04:42 GMT</pubDate>
-      <description>Newly verified community added to Vue 3 &amp; Nuxt Fullstack Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://vue-nuxt-fullstack-hub.netlify.app/#vue-nuxt-fullstack-hub-forum-20261015-1-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 09:11:01 GMT</pubDate>
       <description>Newly verified community added to Vue 3 &amp; Nuxt Fullstack Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
